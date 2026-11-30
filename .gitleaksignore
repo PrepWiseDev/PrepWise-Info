@@ -1,0 +1,5 @@
+# Supabase publishable keys (sb_publishable_) of PROD and QA, TASK-ed50b17e: public by design,
+# the same keys the PrepWise app ships. A secret key (sb_secret_) or service_role key never
+# belongs on these lines or anywhere else in this repo.
+worker/index.js:generic-api-key:21
+worker/index.js:generic-api-key:26
