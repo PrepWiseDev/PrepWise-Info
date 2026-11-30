@@ -21,7 +21,7 @@ VECTOR (Marketing agent) has read/write access to this repository for content ed
   registration in `landing/content/blog/index.ts`
 - `landing/src/app/globals.css` — styles
 - `landing/src/components/constants.ts` — shared content
-- `landing/public/` — marketing assets
+- `landing/public/` — marketing assets (never the two app update policy files, see below)
 - `index.html` — info page content
 
 ### NOT editable by VECTOR
@@ -31,6 +31,23 @@ VECTOR (Marketing agent) has read/write access to this repository for content ed
   (see below). Adding a page means adding it to `SITE_ROUTES` in
   `landing/src/lib/constants.ts`, not hand-editing XML.
 - `landing/src/lib/constants.ts` → `SITE_URL` / `SITE_ROUTES` — canonical host
+- `landing/public/.well-known/prepwise-update-policy.json` and
+  `prepwise-update-policy-qa.json`: content work must never change these two files
+
+## App update policy files (the PrepWise app reads these)
+
+`https://www.prepwise-app.com/.well-known/prepwise-update-policy.json`
+(production) and `.../prepwise-update-policy-qa.json` (QA and development) tell
+the app whether to ask people to update. A push to `main` changes them live.
+
+- Both addresses stay for as long as any PrepWise build from 1.7.0 on is in
+  use. Never delete, rename, move or redirect them.
+- Any change to the production minimums (`recommendedMinimum`,
+  `requiredMinimum`) needs Trent's own YES, after he sees how many users it
+  affects. A YES for one change does not cover the next.
+- Content work must never change these two files.
+- Steps for setting, changing or undoing a minimum, and the exact file format:
+  `docs/architecture/update-screen.md` in the PrepWise repo.
 
 ---
 
