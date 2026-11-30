@@ -10,21 +10,20 @@
 // Universal Link straight into PrepWise.
 //
 // The share lookup tries PROD first, then the QA project, so links created
-// from QA TestFlight builds also render previews during testing. Both anon
-// keys are public client keys (they ship inside the app binaries).
+// from QA TestFlight builds also render previews during testing. Both keys
+// are Supabase publishable keys: public by design, the same ones the app
+// ships. Never put a secret (sb_secret_) or service_role key here.
 
 const SUPABASE_ENVS = [
   {
     name: 'prod',
     url: 'https://xhrzdhakkieuphccygxc.supabase.co',
-    anonKey:
-      'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhocnpkaGFra2lldXBoY2N5Z3hjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjAzNzAwNjQsImV4cCI6MjA3NTk0NjA2NH0.q9Kzp6Rzpnh5__JIJ16kbFvzx7ZIkdgnOFMponwaoUs',
+    publishableKey: 'sb_publishable_-JTSu8idc7esozJTe1uMlA_9uODQZ8B',
   },
   {
     name: 'qa',
     url: 'https://gkknbvzyapjjnmenjbfp.supabase.co',
-    anonKey:
-      'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imdra25idnp5YXBqam5tZW5qYmZwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIzODg5MjQsImV4cCI6MjA5Nzk2NDkyNH0.R_3tfbbWQlTnHMEXFfIdzevyVwQ3mfMJwlkun0KkcO8',
+    publishableKey: 'sb_publishable_RLGQTFF7K8BqHDOQ2dU0rg_5l9vbl08',
   },
 ];
 
@@ -46,8 +45,8 @@ async function fetchShare(shareId) {
         `${env.url}/functions/v1/get-shared-recipe?shareId=${encodeURIComponent(shareId)}`,
         {
           headers: {
-            apikey: env.anonKey,
-            Authorization: `Bearer ${env.anonKey}`,
+            apikey: env.publishableKey,
+            Authorization: `Bearer ${env.publishableKey}`,
           },
         },
       );
