@@ -76,6 +76,7 @@ That list is enforced page-by-page in
 | 14 | `pantry meal planner` | Use case | `/pantry-meal-planner` | **Search Console impression data 2026-08-11** + SERP review | 2026-08-11 |
 | 15 | `mealime alternative` | Blog post | `/blog/mealime-alternative` | Google autocomplete 2026-10-14 (returns `mealime alternatives`, `mealime app alternative`, `apps like mealime`) + Trent D6 decision 2026-10-14 | 2026-10-14 |
 | 16 | `hellofresh alternative` | Blog post | `/blog/hellofresh-alternative` | Google autocomplete 2026-10-15 (returns `hellofresh alternatives`, `hellofresh alternatives reddit`) + topic-queue #1 (Apple Ads search term "Hello Fresh") | 2026-10-15 |
+| 19 | `meal planning for two` | Blog post | `/blog/meal-planning-for-two` | Google autocomplete 2026-07-26 (cluster 8 seed `meal planning for two`) + topic-queue #4; not re-checked 2026-12-01 | 2026-12-01 |
 | 17 | `pantry staples list` | Blog post | `/blog/pantry-staples-list` | Google autocomplete 2026-11-01 (returns `pantry staples list`, `pantry staples list printable`, `pantry staples on a budget`) + topic-queue #2, cluster 10 | 2026-11-01 |
 
 **"SERP review" is not the same as keyword research.** It means the phrase was
@@ -432,6 +433,32 @@ be resolved in the same commit.*
 *Not chased: the "food pantry" (food-bank) sense of the query, which is live in
 this SERP and is what the Penn State result serves. Different searcher, and not
 one PrepWise should be answering.*
+
+---
+
+### 19. `meal planning for two` → /blog/meal-planning-for-two
+
+- **Primary source:** Google autocomplete, 2026-07-26 (seed `meal planning for
+  two`). Cluster: [`keyword-clusters.md`](./keyword-clusters.md) 8. Topic-queue
+  entry 4. Autocomplete could not be re-run on 2026-12-01 (the build machine's
+  outbound limit refused the host).
+- **Search intent:** informational
+- **Page:** /blog/meal-planning-for-two (status: drafted)
+- **Claimed:** 2026-12-01
+
+| Secondary keyword | Source |
+|---|---|
+| meal planning for two adults | ✓ cluster 8 (autocomplete 2026-07-26) |
+| meal planning for two on a budget | ✓ cluster 8 (autocomplete 2026-07-26) |
+| meal planning for two people | ✓ cluster 8 (autocomplete 2026-07-26) |
+| meal planning ideas for two | ✓ cluster 8 (autocomplete 2026-07-26) |
+
+*Cluster audit: all four secondaries come from the cluster's autocomplete run.
+The one-person tail was LEFT OUT: it is cluster 9 and gets its own page. The
+general weekly process belongs to `how to meal plan for the week` (9) and the
+budget method to `how to meal plan on a budget` (11), which already carries
+`how to meal plan on a budget for 2`; this post links to both and covers what
+changes for two people.*
 
 ---
 
