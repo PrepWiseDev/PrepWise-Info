@@ -84,7 +84,7 @@ Ranked by intent strength and by how directly they feed a use-case page. The
 | 5 | `high protein meal prep` | informational | how-to + building blocks | `/macro-meal-planner` | **CONSUMED** → `/blog/high-protein-meal-prep` |
 | 6 | `how to reduce food waste at home` | informational | tactics listicle | `/pantry-tracker`, `/grocery-list-app` | **CONSUMED** → `/blog/how-to-reduce-food-waste-at-home` |
 | 7 | `how long does meal prep last in the fridge` | informational | direct answer + chart | `/meal-prep-app` | open |
-| 8 | `meal planning for two` | informational | how-to | `/meal-prep-app`, `/grocery-list-app` | open |
+| 8 | `meal planning for two` | informational | how-to | `/meal-prep-app`, `/grocery-list-app` | **CONSUMED** → `/blog/meal-planning-for-two` |
 | 9 | `how to meal plan for one person` | informational | how-to | `/meal-prep-app` | open |
 | 10 | `pantry staples list` | informational | listicle | `/pantry-tracker` | **CONSUMED** → `/blog/pantry-staples-list` |
 | 11 | `freezer meal prep` | informational | how-to | `/meal-prep-app` | open |
@@ -283,7 +283,7 @@ kept apart: this post links to that one rather than restating it.*
 
 ---
 
-### 8. `meal planning for two`
+### 8. `meal planning for two` — **CONSUMED** → `/blog/meal-planning-for-two`
 
 - **Seed:** `meal planning for two` → autocomplete, 2026-07-26
 - **Intent:** informational
@@ -554,7 +554,7 @@ kept apart: this post links to that one rather than restating it.*
 
 ## Coverage, honestly
 
-- 23 clusters. 7 consumed. 16 open.
+- 23 clusters. 8 consumed. 15 open.
 - **11** are blocked or downgraded by something real: a missing artefact
   (16), a number we do not have (15), a claim we may not make (19, 12), a format
   we cannot produce (22, 17), an intent mismatch (14), an unverified seed (20),

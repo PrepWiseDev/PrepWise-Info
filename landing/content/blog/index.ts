@@ -2,6 +2,7 @@ import type { BlogPostDraft } from "@/lib/blog";
 import { post as howToMealPlanFromYourPantry } from "./how-to-meal-plan-from-your-pantry";
 import { post as whatCanIMakeWithWhatIHave } from "./what-can-i-make-with-what-i-have";
 import { post as howToMealPlanForTheWeek } from "./how-to-meal-plan-for-the-week";
+import { post as mealPlanningForTwo } from "./meal-planning-for-two";
 import { post as mealPrepForBeginners } from "./meal-prep-for-beginners";
 import { post as howToMealPlanOnABudget } from "./how-to-meal-plan-on-a-budget";
 import { post as highProteinMealPrep } from "./high-protein-meal-prep";
@@ -22,6 +23,7 @@ export const POSTS: readonly BlogPostDraft[] = [
   howToMealPlanFromYourPantry,
   whatCanIMakeWithWhatIHave,
   howToMealPlanForTheWeek,
+  mealPlanningForTwo,
   mealPrepForBeginners,
   howToMealPlanOnABudget,
   highProteinMealPrep,
