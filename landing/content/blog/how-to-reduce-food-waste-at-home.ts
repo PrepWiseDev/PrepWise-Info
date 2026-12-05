@@ -114,8 +114,8 @@ export const post: BlogPost = {
       heading: "Learn what the date on the packet actually means",
       body: [
         "A large amount of edible food is binned on the strength of a date that was never about safety. Most of those labels are the manufacturer's estimate of peak quality, not a point at which food becomes unsafe.",
-        "The FDA sets this out plainly on its [date-labelling page](https://www.fda.gov/food/consumers/confused-date-labels-packaged-foods), which is worth reading once and then not guessing about again. Infant formula is the notable exception, and the page says so.",
-        "This is not a licence to ignore dates. It is a reason to look at the food. Something a day past its printed date and obviously fine is different from something with a use-by date that has passed, and the two get treated the same by most kitchens.",
+        "The USDA sets this out on its [food product dating page](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating), which is worth reading once and then not guessing about again. Infant formula is the notable exception, and the page says so.",
+        "This is not a licence to ignore dates. It is a reason to look at the food. A food a day past its quality date, stored properly and showing no sign of spoiling, is different from one that has been left out or has turned, and the two get treated the same by most kitchens.",
       ],
     },
     {
@@ -184,7 +184,7 @@ export const post: BlogPost = {
     {
       question: "Does the date on the packet mean the food is unsafe?",
       answer:
-        "Usually not. Most date labels are the manufacturer's estimate of peak quality rather than a safety cutoff, which the FDA explains directly on its date-labelling page. Use-by dates on certain products are different, and infant formula is a specific exception.",
+        "Usually not. Most date labels are the manufacturer's estimate of peak quality rather than a safety cutoff, which the USDA explains on its food product dating page. Infant formula is the exception, so do not use it past its use-by date.",
     },
     {
       question: "What is the eat-me-first shelf?",

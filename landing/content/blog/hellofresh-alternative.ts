@@ -58,7 +58,7 @@ export const post: BlogPostDraft = {
       id: "what-hellofresh-does",
       heading: "What HelloFresh does well",
       body: [
-        "Everything here comes from HelloFresh's own site, read on October 15, 2026. By its description, you pick recipes each week, portioned ingredients and step-by-step instructions arrive at your door, and you cook. It says delivery is once a week, that you can skip a week or cancel, and that it ships anywhere in the United States except Alaska and Hawaii.",
+        "Everything here comes from HelloFresh's own pages, read on October 15, 2026. By its description of [how it works](https://www.hellofresh.com/about/how-it-works), you pick recipes each week, portioned ingredients and step-by-step instructions arrive at your door, and you cook. Its help pages explain [how to skip a delivery week](https://support.hellofresh.com/hc/en-us/articles/115008543907-How-do-I-skip-a-delivery-week-) and [where it delivers](https://support.hellofresh.com/hc/en-us/articles/115008758248-Where-do-you-deliver-), which leaves out Alaska and Hawaii, and a separate guide covers [how to cancel](https://www.hellofresh.com/about/how-to-cancel-hellofresh-subscription).",
         "That is a real service, and it removes three jobs at once: deciding, shopping and portioning. If those were the jobs that made you give up on cooking at home, a box is a reasonable answer to them.",
       ],
     },
@@ -84,7 +84,7 @@ export const post: BlogPostDraft = {
       heading: "Where PrepWise fits, honestly",
       body: [
         "PrepWise keeps a pantry, shows which recipes you can cook from it right now, and writes the shopping list as the gap between your plan and your shelf. The pantry can be loaded from a photo of a shelf or a grocery receipt. The assistant can generate a recipe or plan a week, and each recipe carries calories, protein, carbs and fat.",
-        "It is on iPhone and free to download. The free tier holds 15 saved recipes and 20 assistant messages a day. PrepWise Pro is $6.99 a month or $39.99 a year, with a 7-day free trial.",
+        "It is on iPhone and free to download. The free tier holds 15 saved recipes and 20 assistant messages a day. PrepWise Pro is $6.99 a month or $39.99 a year. The yearly plan has a 7-day free trial and the monthly plan has none.",
         "The [pantry meal planner page](/pantry-meal-planner) shows how the plan is built, and the [shopping list page](/grocery-list-app) covers the list.",
       ],
     },

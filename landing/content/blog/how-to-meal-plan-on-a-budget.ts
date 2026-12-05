@@ -121,7 +121,7 @@ export const post: BlogPost = {
       heading: "Plan one or two meals with no meat in them",
       body: [
         "This is the single biggest per-meal lever available, and it does not require anyone to change what they think of themselves. It is one dinner.",
-        "Beans, lentils, eggs, tinned fish and peanut butter all carry a meal at a fraction of the cost of meat, and every one of them keeps for a long time, so they are also low-waste. The USDA's [healthy eating on a budget guidance](https://www.myplate.gov/eat-healthy/healthy-eating-budget) covers the swaps and the shopping side without selling you anything.",
+        "Beans, lentils, eggs, tinned fish and peanut butter all carry a meal at a fraction of the cost of meat, and every one of them keeps for a long time, so they are also low-waste. The USDA's Nutrition.gov page on [nutrition on a budget](https://www.nutrition.gov/topics/food-security-and-access/nutrition-budget) covers planning, shopping and cooking without selling you anything.",
         "Put it on a night when nobody has strong opinions. A lentil dish on a Tuesday goes unremarked. The same dish on a Friday becomes a discussion.",
       ],
     },
@@ -149,7 +149,7 @@ export const post: BlogPost = {
       body: [
         "None of these tactics needs an app, and the pen-and-paper version works. The step that decays is the first one. Keeping an accurate picture of the kitchen by hand is the chore people abandon, and once it is stale the plan quietly goes back to being written from recipes, which is where the duplicate buys come from.",
         "[PrepWise](/) holds the pantry so recipes carry a live availability indicator, reserves ingredients when you plan a meal so two dinners cannot claim the same pack, and writes the shopping list as the gap between your week and your shelf. The pantry can be loaded from a photo of a shelf or a grocery receipt rather than typed.",
-        "The [shopping list side](/grocery-list-app) and the [pantry tracking side](/pantry-tracker) each have a page. PrepWise is on iPhone, free to download, and the free tier holds 15 saved recipes and 20 assistant messages a day. Pro is $6.99 a month or $39.99 a year with a 7-day trial, and if the budget is the reason you are here, the free tier is a reasonable place to stay.",
+        "The [shopping list side](/grocery-list-app) and the [pantry tracking side](/pantry-tracker) each have a page. PrepWise is on iPhone, free to download, and the free tier holds 15 saved recipes and 20 assistant messages a day. Pro is $6.99 a month or $39.99 a year (the 7-day free trial is on the yearly plan only), and if the budget is the reason you are here, the free tier is a reasonable place to stay.",
       ],
     },
     {

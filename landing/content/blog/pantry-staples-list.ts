@@ -63,7 +63,7 @@ export const post: BlogPostDraft = {
       id: "the-core",
       heading: "The core: items that turn into dinner",
       body: [
-        "These cover most weeknight cooking when you add one fresh thing, whether that is chicken thighs, a bag of spinach or whatever is on sale.",
+        "These cover most weeknight cooking when you add one fresh thing, whether that is chicken thighs, a bag of spinach or whatever is on sale. Not all of them live in the cupboard: eggs and butter belong in the fridge.",
       ],
       list: {
         items: [
@@ -77,9 +77,9 @@ export const post: BlogPostDraft = {
           "Salt, black pepper, and chili flakes",
           "Onions and garlic",
           "Potatoes",
-          "Eggs",
+          "Eggs (keep in the fridge)",
           "Flour",
-          "Butter",
+          "Butter (keep in the fridge)",
           "Peanut butter or jam",
           "Coffee or tea, if you drink it",
         ],
@@ -133,7 +133,7 @@ export const post: BlogPostDraft = {
       heading: "Keep them where you can see them",
       body: [
         "A staple you cannot see is a staple you buy twice. Put the core at eye level and the occasional items higher up.",
-        "For how long each item keeps, use the USDA's [FoodKeeper](https://www.foodsafety.gov/keep-food-safe/foodkeeper-app) rather than a list's guess. Printed dates are a separate matter, and the FDA explains what [date labels actually mean](https://www.fda.gov/food/consumers/confused-date-labels-packaged-foods).",
+        "For how long each item keeps, use the USDA's [FoodKeeper](https://www.foodsafety.gov/keep-food-safe/foodkeeper-app) rather than a list's guess. Printed dates are a separate matter, and the USDA explains them on its [food product dating page](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating).",
       ],
     },
     {
@@ -167,7 +167,7 @@ export const post: BlogPostDraft = {
     {
       question: "What are the most important pantry staples?",
       answer:
-        "The ones you use in many meals and that keep well: rice, pasta, canned tomatoes, beans or lentils, cooking oil, onions, garlic, eggs and a few spices. Your own list should be built from what you cook, not copied from a general one.",
+        "The ones you use in many meals and that keep well: rice, pasta, canned tomatoes, beans or lentils, cooking oil, onions, garlic, eggs and a few spices, with the eggs kept in the fridge. Your own list should be built from what you cook, not copied from a general one.",
     },
     {
       question: "What pantry staples should I stock up on?",
