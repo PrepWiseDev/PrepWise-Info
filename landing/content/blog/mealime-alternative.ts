@@ -99,7 +99,7 @@ export const post: BlogPostDraft = {
       heading: "Where PrepWise fits, honestly",
       body: [
         "PrepWise keeps a pantry, shows which recipes you can cook from it right now, and writes the shopping list as the gap between your plan and your shelf. The pantry can be loaded from a photo of a shelf or a grocery receipt. The assistant can generate a recipe or plan a week, and each recipe carries calories, protein, carbs and fat.",
-        "It is on iPhone and free to download. The free tier holds 15 saved recipes and 20 assistant messages a day. PrepWise Pro is $6.99 a month or $39.99 a year, with a 7-day free trial.",
+        "It is on iPhone and free to download. The free tier holds 15 saved recipes and 20 assistant messages a day. PrepWise Pro is $6.99 a month or $39.99 a year. The yearly plan has a 7-day free trial and the monthly plan has none.",
         "What it is not is a library written and tested by a food team. Recipes in PrepWise come from the assistant or from you, so if the thing you loved about Mealime was a large set of recipes someone else had cooked and checked, Meals Hub is the closer match.",
         "If the shopping list is the part you want, the [shopping list page](/grocery-list-app) shows how it is built, and the [pantry meal planner page](/pantry-meal-planner) covers the plan side.",
       ],

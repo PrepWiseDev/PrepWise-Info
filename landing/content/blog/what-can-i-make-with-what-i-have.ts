@@ -127,9 +127,9 @@ export const post: BlogPost = {
     },
     {
       id: "how-long-things-actually-keep",
-      heading: "Check the clock before you trust the date on the packet",
+      heading: "Check the clock, not only the date on the packet",
       body: [
-        "This method runs on knowing what is closest to going off, and the printed date is a poor guide. Most of those dates are about quality rather than safety, which the [FDA explains directly on its date-labelling page](https://www.fda.gov/food/consumers/confused-date-labels-packaged-foods).",
+        "This method runs on knowing what is closest to going off, and a printed date alone does not tell you that. It matters when the pack was opened and how it has been kept. Follow the storage instructions on the package, and if you are not sure something is safe to eat, throw it out.",
         "For actual storage times, the USDA publishes them rather than estimating: the [FoodKeeper storage guide](https://www.foodsafety.gov/keep-food-safe/foodkeeper-app) covers hundreds of foods in the fridge, the freezer and the cupboard. Cooked leftovers get their own guidance in the [USDA's leftovers and food safety page](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety), which is worth reading once and then not guessing about again.",
         "Use those for the edge cases. For everything else, the ordering is enough: fresh and opened first, sealed and dry last.",
       ],
