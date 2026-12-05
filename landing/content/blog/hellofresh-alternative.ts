@@ -20,8 +20,10 @@ import { OG_IMAGE } from "@/lib/constants";
 //     you do with the food you already own), says who it is NOT for, or tells
 //     the reader what HelloFresh still does better.
 //
-// EVERY CLAIM ABOUT HELLOFRESH comes from www.hellofresh.com, read 2026-10-15
-// (home page and its FAQ). NO HelloFresh price, rating or customer count
+// CLAIMS ABOUT HELLOFRESH come from www.hellofresh.com. Weekly delivery,
+// skipping and cancelling: /about/how-it-works and the cancel guide, read
+// 2026-12-05. The rest: home page and FAQ, read 2026-10-15. No delivery area is
+// stated: the help page that carried it no longer resolves. NO HelloFresh price, rating or customer count
 // appears: it prints promotions and percentages that change by the week.
 // PrepWise numbers come from references/stats.md.
 export const post: BlogPostDraft = {
@@ -58,7 +60,7 @@ export const post: BlogPostDraft = {
       id: "what-hellofresh-does",
       heading: "What HelloFresh does well",
       body: [
-        "Everything here comes from HelloFresh's own pages, read on October 15, 2026. By its description of [how it works](https://www.hellofresh.com/about/how-it-works), you pick recipes each week, portioned ingredients and step-by-step instructions arrive at your door, and you cook. Its help pages explain [how to skip a delivery week](https://support.hellofresh.com/hc/en-us/articles/115008543907-How-do-I-skip-a-delivery-week-) and [where it delivers](https://support.hellofresh.com/hc/en-us/articles/115008758248-Where-do-you-deliver-), which leaves out Alaska and Hawaii, and a separate guide covers [how to cancel](https://www.hellofresh.com/about/how-to-cancel-hellofresh-subscription).",
+        "Everything here comes from HelloFresh's own pages, read on December 5, 2026. By its description of [how it works](https://www.hellofresh.com/about/how-it-works), you tailor your box each week, open it to pre-measured ingredients and step-by-step recipes, and cook. Delivery is weekly, and its guide to [skipping a week or cancelling](https://www.hellofresh.com/about/how-to-cancel-hellofresh-subscription) covers how to stop.",
         "That is a real service, and it removes three jobs at once: deciding, shopping and portioning. If those were the jobs that made you give up on cooking at home, a box is a reasonable answer to them.",
       ],
     },
@@ -118,7 +120,7 @@ export const post: BlogPostDraft = {
     {
       question: "Can I skip weeks or cancel HelloFresh?",
       answer:
-        "HelloFresh's own site says you can skip a week by pausing your order, or cancel your subscription. Check its current terms before you act, since they can change.",
+        "HelloFresh's own site says you can skip a delivery week, pause, or cancel your subscription. Check its current terms before you act, since they can change.",
     },
     {
       question: "Does PrepWise deliver ingredients like HelloFresh?",

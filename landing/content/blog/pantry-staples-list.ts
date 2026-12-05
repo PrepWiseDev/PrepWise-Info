@@ -133,7 +133,7 @@ export const post: BlogPostDraft = {
       heading: "Keep them where you can see them",
       body: [
         "A staple you cannot see is a staple you buy twice. Put the core at eye level and the occasional items higher up.",
-        "For how long each item keeps, use the USDA's [FoodKeeper](https://www.foodsafety.gov/keep-food-safe/foodkeeper-app) rather than a list's guess. Printed dates are a separate matter, and the USDA explains them on its [food product dating page](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating).",
+        "For how long each item keeps, use the USDA's [FoodKeeper](https://www.foodsafety.gov/keep-food-safe/foodkeeper-app) rather than a list's guess.",
       ],
     },
     {
@@ -192,7 +192,7 @@ export const post: BlogPostDraft = {
     {
       question: "How long do pantry staples last?",
       answer:
-        "It varies by item and by how it is stored. The USDA FoodKeeper lists storage times for hundreds of foods, which is more reliable than a general rule. Printed dates are usually about quality, not safety.",
+        "It varies by item and by how it is stored. The USDA FoodKeeper lists storage times for hundreds of foods, which is more reliable than a general rule. Follow any storage instructions on the package too.",
     },
   ],
 

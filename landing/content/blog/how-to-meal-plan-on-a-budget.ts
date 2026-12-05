@@ -113,7 +113,7 @@ export const post: BlogPost = {
         "The cheap pack and the cheap meal are different things, and shelf prices only tell you about the first one. A large pack of chicken thighs costs more at the till and less per dinner than a small pack of breasts. Dried lentils cost pennies per portion and look like nothing on the shelf.",
         "The number that matters is roughly what one serving costs, and you only need it to be approximate. Do it once for the six or seven meals you cook most, write the numbers down, and you will not need to do it again.",
         "Then use it to choose, not to feel bad. If two meals are equally welcome and one is half the price per serving, the plan should lean on that one. That is the whole use of the number.",
-        "If you want a reference point for what a household of your size typically spends on food, the USDA publishes [monthly food plan cost reports](https://www.fns.usda.gov/cnpp/usda-food-plans-cost-food-monthly-reports) at four spending levels. Those are their figures and worth reading directly, rather than any number a meal-planning site quotes at you.",
+        "If you want a reference point for what a household of your size typically spends on food, the USDA publishes [monthly food plan cost reports](https://www.fna.usda.gov/research/cnpp/usda-food-plans/cost-food-monthly-reports) at four spending levels. Those are their figures and worth reading directly, rather than any number a meal-planning site quotes at you.",
       ],
     },
     {
@@ -121,7 +121,7 @@ export const post: BlogPost = {
       heading: "Plan one or two meals with no meat in them",
       body: [
         "This is the single biggest per-meal lever available, and it does not require anyone to change what they think of themselves. It is one dinner.",
-        "Beans, lentils, eggs, tinned fish and peanut butter all carry a meal at a fraction of the cost of meat, and every one of them keeps for a long time, so they are also low-waste. The USDA's Nutrition.gov page on [nutrition on a budget](https://www.nutrition.gov/topics/food-security-and-access/nutrition-budget) covers planning, shopping and cooking without selling you anything.",
+        "Beans, lentils, eggs, tinned fish and peanut butter all carry a meal at a fraction of the cost of meat, and every one of them keeps for a long time, so they are also low-waste. The USDA's Nutrition.gov page on [nutrition on a budget](https://www.nutrition.gov/topics/food-security-and-access/nutrition-budget) covers planning and shopping without selling you anything.",
         "Put it on a night when nobody has strong opinions. A lentil dish on a Tuesday goes unremarked. The same dish on a Friday becomes a discussion.",
       ],
     },

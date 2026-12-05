@@ -74,7 +74,7 @@ export const post: BlogPost = {
           "Buy for the week you are actually having, not a notional one.",
           "Check what you already own before you write the list.",
           "Store things where they last longest, not where they fit.",
-          "Learn what the printed date actually means.",
+          "Read the whole label, not only the date.",
           "Keep an eat-me-first shelf at eye level.",
           "Cook in clock order rather than in order of preference.",
           "Freeze on the day you notice, not the day it turns.",
@@ -111,11 +111,10 @@ export const post: BlogPost = {
     },
     {
       id: "what-the-date-means",
-      heading: "Learn what the date on the packet actually means",
+      heading: "Read the whole label, not only the date",
       body: [
-        "A large amount of edible food is binned on the strength of a date that was never about safety. Most of those labels are the manufacturer's estimate of peak quality, not a point at which food becomes unsafe.",
-        "The USDA sets this out on its [food product dating page](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating), which is worth reading once and then not guessing about again. Infant formula is the notable exception, and the page says so.",
-        "This is not a licence to ignore dates. It is a reason to look at the food. A food a day past its quality date, stored properly and showing no sign of spoiling, is different from one that has been left out or has turned, and the two get treated the same by most kitchens.",
+        "A date on a packet is easy to read and easy to misread. Check the words printed beside it, and remember that the date alone does not tell you when the pack was opened or how it has been kept.",
+        "Follow what the package says about storing the food and using it once it is open. If you are not sure something is still safe to eat, throw it out.",
       ],
     },
     {
@@ -182,9 +181,9 @@ export const post: BlogPost = {
         "Buying for a week that does not happen, and forgetting what you already have. Both occur before anything is thrown away, which is why they are the two worth fixing first. Storage mistakes come third.",
     },
     {
-      question: "Does the date on the packet mean the food is unsafe?",
+      question: "How should I treat the date on a packet?",
       answer:
-        "Usually not. Most date labels are the manufacturer's estimate of peak quality rather than a safety cutoff, which the USDA explains on its food product dating page. Infant formula is the exception, so do not use it past its use-by date.",
+        "Read the words printed beside it and follow the storage instructions on the package, including any for after opening. If you are not sure the food is still safe to eat, throw it out.",
     },
     {
       question: "What is the eat-me-first shelf?",
