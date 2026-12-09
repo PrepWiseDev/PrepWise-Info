@@ -80,7 +80,7 @@ export const post: BlogPostDraft = {
       heading: "Where PrepWise fits, honestly",
       body: [
         "PrepWise keeps a pantry, shows which recipes you can cook from it right now, and writes the shopping list as the gap between your plan and your shelf. The pantry can be loaded from a photo of a shelf or a grocery receipt. The assistant can generate a recipe or plan a week, and each recipe carries calories, protein, carbs and fat.",
-        "It is on iPhone and free to download. The free tier holds 15 saved recipes and 20 assistant messages a day. PrepWise Pro is $6.99 a month or $39.99 a year, with a 7-day free trial.",
+        "It is on iPhone and free to download. The free tier holds 15 saved recipes and 20 assistant messages a day. PrepWise Pro is $6.99 a month or $39.99 a year. The yearly plan has a 7-day free trial and the monthly plan has none.",
         "What it does not do is price your list at a named store or hold it to a budget. If a weekly total is the number you care about, TapCook is the closer match. For the money side of planning without an app, the [budget meal planning guide](/blog/how-to-meal-plan-on-a-budget) covers the method.",
         "If your pantry is the part you want to work with, the [pantry meal planner page](/pantry-meal-planner) shows how the plan is built, and the [shopping list page](/grocery-list-app) shows how the list falls out of it. A good start is the [pantry staples list](/blog/pantry-staples-list), so the shelf is not empty on day one.",
       ],

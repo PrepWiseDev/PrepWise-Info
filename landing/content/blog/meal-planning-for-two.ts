@@ -80,7 +80,7 @@ export const post: BlogPostDraft = {
       id: "whole-package",
       heading: "Plan around the whole package",
       body: [
-        "Start with the things that spoil and come in a fixed amount: greens, herbs, dairy, fresh meat and fish. Rice, pasta and cans can wait, because the rest of them keeps.",
+        "Start with the things that spoil and come in a fixed amount: greens, herbs, dairy, fresh meat and fish. Rice, pasta and unopened cans can wait, because they keep.",
         "For each of those packages, name the second use before you buy it. Spinach goes into one dinner raw or wilted and into another cooked down. A tub of plain yogurt becomes a sauce on one night and a topping on another. A pack of meat is split on shopping day, and the part without a night on the plan goes into the freezer.",
         "If you cannot name a second use or freeze the rest, buy a smaller amount or pick a different dinner.",
         "This sits inside an ordinary weekly routine. If you do not have one yet, start with [how to meal plan for the week](/blog/how-to-meal-plan-for-the-week) and add the package check to it.",
@@ -161,7 +161,7 @@ export const post: BlogPostDraft = {
       body: [
         "Four dinners for two will fit on a note on the fridge door. The part that slips is remembering what is open, what is frozen and what the plan has already spoken for.",
         "[PrepWise](/) keeps that pantry for you and shows which recipes you can cook from it. When you plan a meal it reserves the ingredients, and the shopping list is what the plan is still missing. You can load the pantry from a photo of a shelf or a grocery receipt.",
-        "PrepWise is on iPhone and free to download. The free tier holds 15 saved recipes and 20 assistant messages a day. PrepWise Pro is $6.99 a month or $39.99 a year, with a 7-day free trial.",
+        "PrepWise is on iPhone and free to download. The free tier holds 15 saved recipes and 20 assistant messages a day. PrepWise Pro is $6.99 a month or $39.99 a year. The yearly plan has a 7-day free trial and the monthly plan has none.",
       ],
     },
     {
