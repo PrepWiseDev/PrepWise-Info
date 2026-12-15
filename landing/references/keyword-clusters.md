@@ -90,7 +90,7 @@ Ranked by intent strength and by how directly they feed a use-case page. The
 | 11 | `freezer meal prep` | informational | how-to | `/meal-prep-app` | open |
 | 12 | `how to meal plan for macros` | informational | how-to | `/macro-meal-planner` | open |
 | 13 | `what to do with leftovers` | informational | templates listicle | `/pantry-tracker` | open |
-| 14 | `how to organize a pantry` | informational | how-to | `/pantry-tracker` | open |
+| 14 | `how to organize a pantry` | informational | how-to | `/pantry-tracker` | **CONSUMED** → `/blog/how-to-organize-a-pantry` |
 | 15 | `grocery budget for 2` | informational | how-to + numbers | `/grocery-list-app` | open |
 | 16 | `meal planning template` | transactional-ish | tool + guide | `/meal-prep-app` | open |
 | 17 | `meal prep containers` | commercial | buyer guide | `/meal-prep-app` | open (weak fit) |
@@ -400,7 +400,7 @@ kept apart: this post links to that one rather than restating it.*
 
 ---
 
-### 14. `how to organize a pantry`
+### 14. `how to organize a pantry` — **CONSUMED** → `/blog/how-to-organize-a-pantry`
 
 - **Seed:** `how to organize a pantry` → autocomplete, 2026-07-26
 - **Intent:** informational — but read the tails before writing. They are almost
