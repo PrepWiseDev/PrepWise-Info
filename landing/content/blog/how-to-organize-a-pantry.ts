@@ -60,7 +60,7 @@ export const post: BlogPostDraft = {
       id: "empty-it",
       heading: "Start by taking everything out",
       body: [
-        "Clear a counter or the table and empty the pantry completely. It feels like more work than shifting things around. It is the only way to see what you own, and you will find the duplicates immediately.",
+        "Clear a counter or the table and empty the pantry completely. As you go, set matching items side by side and check the back corners for anything left behind.",
         "Wipe the shelves while they are bare. Then sort the food into three piles: keep, use up first, and throw out.",
       ],
     },
@@ -68,7 +68,7 @@ export const post: BlogPostDraft = {
       id: "check-dates",
       heading: "Decide what stays",
       body: [
-        "If you are unsure how a food should be stored, look it up in [FoodKeeper](https://www.foodsafety.gov/keep-food-safe/foodkeeper-app). It was developed by the USDA's Food Safety and Inspection Service, with Cornell University and the Food Marketing Institute.",
+        "If you are unsure how a food should be stored, look it up in [FoodKeeper](https://www.foodsafety.gov/keep-food-safe/foodkeeper-app) on FoodSafety.gov.",
         "Be honest about the rest. The spice you bought for one recipe, the can that arrived in a gift box, the pasta shape nobody likes. If you have not used it in a year, it is taking up the space that your actual food needs.",
         "The [EPA](https://www.epa.gov/recycle/preventing-wasted-food-home) notes that nutritious, safe and untouched food can be donated to food banks. Ask what they accept before you drop anything off.",
       ],
@@ -87,7 +87,7 @@ export const post: BlogPostDraft = {
       heading: "Put what you use most where you can see it",
       body: [
         "Give eye level and waist level to the food you reach for weekly. Put occasional things on the top shelf, and heavy things you use less often on a low one.",
-        "Keep like with like and put the newer packet behind the older one. That one habit does more than any bin, because the old food ends up in front.",
+        "Keep like with like. When you add a new packet, put it behind the one you already have, so the older one stays in front.",
       ],
     },
     {
@@ -95,7 +95,7 @@ export const post: BlogPostDraft = {
       heading: "Deep shelves, closets and cabinets",
       body: [
         "The trouble with a deep shelf is the back. Food goes there and is forgotten. Keep tall, narrow things at the back and short things in front so you can see over them, or use a pull-out tray or lazy Susan if you want to buy one.",
-        "In a small cabinet, the same rule holds: one layer deep where you can manage it. If you cannot see it without moving something, you will not remember you own it.",
+        "In a small cabinet, try the same idea and keep it one layer deep where you can, so you can see each item without moving another.",
         "Sort the food first, then add labels and clear containers where you want them. The [EPA](https://www.epa.gov/recycle/preventing-wasted-food-home) advises storing grains, and food bought in bulk, in airtight, labeled containers.",
       ],
     },
