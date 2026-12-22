@@ -26,12 +26,13 @@ import { OG_IMAGE } from "@/lib/constants";
 //
 // NO NUMBER about waste, savings or time appears. Storage times are linked
 // (FoodKeeper), never quoted. Item counts are counts of lists on this page.
+// Plan limits are left out: the App Store page does not state them.
 export const post: BlogPostDraft = {
   slug: "how-to-organize-a-pantry",
   title: "How to Organize a Pantry So You Can Find the Food Fast",
   h1: "How to organize a pantry so you can find the food again",
   description:
-    "How to organize a pantry in one afternoon: empty it, sort by how you cook, put daily items at eye level, and keep a list so nothing is bought twice. No bins.",
+    "How to organize a pantry: empty it, sort by how you cook, put daily items at eye level, and keep a list you can check before each trip to the grocery store.",
   ogDescription:
     "A pantry is organized when you can find dinner in it. Five steps that start with the food, not the baskets.",
   primaryKeyword: "how to organize a pantry",
@@ -50,8 +51,8 @@ export const post: BlogPostDraft = {
   },
 
   intro: [
-    "To organize a pantry, take everything out, throw away what is expired, group what is left by how you cook, and put the things you use most at eye level. Then write down what you own. The shelves are the easy part. The list is what keeps the pantry organized in week six.",
-    "Most guides lead with baskets and matching jars. That makes a pantry look good on the day. It does not stop you buying a third bag of rice because you could not see the first two. This page is about the other goal: opening the door and knowing what dinner can be.",
+    "To organize a pantry, take everything out, set aside what you will not eat, group the rest by how you cook, and put the things you use most at eye level. Then write down what you own, and check that list before you shop.",
+    "The goal on this page is not matching jars. It is opening the door and knowing what dinner can be.",
   ],
 
   sections: [
@@ -67,16 +68,16 @@ export const post: BlogPostDraft = {
       id: "check-dates",
       heading: "Decide what stays",
       body: [
-        "Check anything that looks old. A date on a package is not always a safety line, so for how long different foods keep, use the USDA's [FoodKeeper](https://www.foodsafety.gov/keep-food-safe/foodkeeper-app) instead of guessing.",
+        "If you are unsure how a food should be stored, look it up in [FoodKeeper](https://www.foodsafety.gov/keep-food-safe/foodkeeper-app). It was developed by the USDA's Food Safety and Inspection Service, with Cornell University and the Food Marketing Institute.",
         "Be honest about the rest. The spice you bought for one recipe, the can that arrived in a gift box, the pasta shape nobody likes. If you have not used it in a year, it is taking up the space that your actual food needs.",
-        "Usable food you will not eat can go to a food pantry. Ask before you drop it off, since they have their own rules on what they accept.",
+        "The [EPA](https://www.epa.gov/recycle/preventing-wasted-food-home) notes that nutritious, safe and untouched food can be donated to food banks. Ask what they accept before you drop anything off.",
       ],
     },
     {
       id: "group-by-cooking",
       heading: "Group by how you cook, not by category",
       body: [
-        "Most guides say sort into categories: grains, cans, baking, snacks. That works, but it is the filing system of a shop. A kitchen is used in meals.",
+        "You can sort by type: grains, cans, baking, snacks. Another way is to sort by the meals you make.",
         "Try zones that match what you do. Everything for breakfast in one place. The things that make a weeknight dinner (rice, pasta, canned tomatoes, beans, stock) together. Baking in its own corner, since you reach for it less often.",
         "If you are building the dinner zone from scratch, our [pantry staples list](/blog/pantry-staples-list) is a short place to start.",
       ],
@@ -85,7 +86,7 @@ export const post: BlogPostDraft = {
       id: "eye-level",
       heading: "Put what you use most where you can see it",
       body: [
-        "Eye level and waist level are the best real estate. Give them to the food you reach for weekly. The top shelf is for the occasional things, and the floor is for heavy items you do not need often, such as a big bag of rice.",
+        "Give eye level and waist level to the food you reach for weekly. Put occasional things on the top shelf, and heavy things you use less often on a low one.",
         "Keep like with like and put the newer packet behind the older one. That one habit does more than any bin, because the old food ends up in front.",
       ],
     },
@@ -95,16 +96,16 @@ export const post: BlogPostDraft = {
       body: [
         "The trouble with a deep shelf is the back. Food goes there and is forgotten. Keep tall, narrow things at the back and short things in front so you can see over them, or use a pull-out tray or lazy Susan if you want to buy one.",
         "In a small cabinet, the same rule holds: one layer deep where you can manage it. If you cannot see it without moving something, you will not remember you own it.",
-        "Labels and clear containers help if you like them. They are a finish, not the system. A well-sorted pantry in the original packaging works fine.",
+        "Sort the food first, then add labels and clear containers where you want them. The [EPA](https://www.epa.gov/recycle/preventing-wasted-food-home) advises storing grains, and food bought in bulk, in airtight, labeled containers.",
       ],
     },
     {
       id: "write-it-down",
       heading: "Write down what you own",
       body: [
-        "Before anything goes back, make a list of what is staying. A note on your phone is enough. It takes ten minutes and it is the step most guides mention once and move on from.",
+        "Before anything goes back, make a list of what is staying. A note on your phone is enough.",
         "The list is what makes the pantry useful when you are at the shop. You check it before you buy, so you stop picking up a second jar of cumin. It also shows what to cook next. If you have three cans of chickpeas and nothing planned for them, that is dinner on Thursday. The [EPA's page on preventing wasted food at home](https://www.epa.gov/recycle/preventing-wasted-food-home) makes the same point: know what you have before you shop.",
-        "The catch is keeping the list true. A list written on Sunday is wrong by Friday unless you update it, and most people stop. That is the real reason pantries drift back into a mess.",
+        "The catch is keeping the list true. Update it when you use something up and when you bring something new home.",
       ],
     },
     {
@@ -121,7 +122,7 @@ export const post: BlogPostDraft = {
       body: [
         "You can do everything above with a notes app. If your pantry is small and you cook the same things, you should.",
         "[PrepWise](/pantry-tracker) is for when the list keeps going stale. It keeps your pantry as a list you can load from a photo of a shelf or a receipt, shows which recipes you can cook from what is there, and reserves the ingredients when you plan a meal. The shopping list is whatever is missing between the plan and the shelf. [How to meal plan from your pantry](/blog/how-to-meal-plan-from-your-pantry) walks through that side.",
-        "PrepWise is on iPhone and free to download. The free tier holds 15 saved recipes and 20 assistant messages a day.",
+        "PrepWise is on iPhone and free to download, with in-app purchases.",
       ],
     },
     {
@@ -138,7 +139,7 @@ export const post: BlogPostDraft = {
     {
       question: "What is the best way to organize a pantry?",
       answer:
-        "Take everything out, clean the shelves, throw away what is expired, then group the food by how you cook and put the items you use most at eye level. Finish by writing down what you own so you can check it before you shop.",
+        "Take everything out, clean the shelves, set aside what you will not eat, then group the rest by how you cook and put the items you use most at eye level. Finish by writing down what you own so you can check it before you shop.",
     },
     {
       question: "How do I organize a pantry with deep shelves?",
@@ -158,12 +159,12 @@ export const post: BlogPostDraft = {
     {
       question: "Do I need containers and labels to organize a pantry?",
       answer:
-        "No. They help some people find things and they make a pantry look neat, but sorting, putting the newest food behind the oldest and keeping a list do more. Start with those.",
+        "Start by sorting the food, putting the newest behind the oldest and keeping a list. For grains and food bought in bulk, the EPA advises airtight, labeled containers. Past that, add containers and labels where they help you.",
     },
     {
       question: "How often should I reorganize my pantry?",
       answer:
-        "A quick look at the back of each shelf every few months is enough for most kitchens. Do a full empty-out when the pantry stops working, or when your cooking changes.",
+        "Try a quick look at the back of each shelf every few months. Do a full empty-out when the pantry stops working for you, or when your cooking changes.",
     },
   ],
 
