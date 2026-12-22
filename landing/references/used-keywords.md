@@ -79,6 +79,7 @@ That list is enforced page-by-page in
 | 19 | `meal planning for two` | Blog post | `/blog/meal-planning-for-two` | Google autocomplete 2026-07-26 (cluster 8 seed `meal planning for two`) + topic-queue #4; not re-checked 2026-12-01 | 2026-12-01 |
 | 17 | `pantry staples list` | Blog post | `/blog/pantry-staples-list` | Google autocomplete 2026-11-01 (returns `pantry staples list`, `pantry staples list printable`, `pantry staples on a budget`) + topic-queue #2, cluster 10 | 2026-11-01 |
 | 18 | `tapcook alternative` | Blog post | `/blog/tapcook-alternative` | Google autocomplete 2026-11-15 (returns `tapcook alternative`, `tapcook alternative for android`; `apps like tapcook`) + topic-queue #3 (Apple Ads search term "tapcook: budget meal plans") | 2026-11-15 |
+| 20 | `how to organize a pantry` | Blog post | `/blog/how-to-organize-a-pantry` | Google autocomplete 2026-07-26 (cluster 14 seed) + topic-queue #5; not re-checked 2026-12-15 | 2026-12-15 |
 
 **"SERP review" is not the same as keyword research.** It means the phrase was
 searched, the ranking pages were read, and the page was written to match their
@@ -434,6 +435,29 @@ be resolved in the same commit.*
 *Not chased: the "food pantry" (food-bank) sense of the query, which is live in
 this SERP and is what the Penn State result serves. Different searcher, and not
 one PrepWise should be answering.*
+
+---
+
+### 20. `how to organize a pantry` → /blog/how-to-organize-a-pantry
+
+- **Primary source:** Google autocomplete, 2026-07-26 (cluster 14 seed); not
+  re-checked 2026-12-15. Cluster: [`keyword-clusters.md`](./keyword-clusters.md)
+  14. Topic-queue entry 5.
+- **Search intent:** informational, how-to (tails lean to shelving)
+- **Page:** /blog/how-to-organize-a-pantry (status: drafted)
+- **Claimed:** 2026-12-15
+
+| Secondary keyword | Source |
+|---|---|
+| how to organize a pantry closet | ✓ cluster 14 (autocomplete) |
+| how to organize a pantry cabinet | ✓ cluster 14 (autocomplete) |
+| pantry organization ideas | ✓ cluster 14 (autocomplete) |
+| how to organize a pantry with deep shelves | ✓ cluster 14 (autocomplete) |
+| pantry tracker | Apple Ads keyword (topic-queue) |
+
+*Cluster audit: all from the cluster's autocomplete list or the Apple Ads term
+list. Product-pick tails (`dollar tree`, `wire shelves`, baskets) were LEFT OUT:
+that searcher wants a shopping guide, which this post is not.*
 
 ---
 

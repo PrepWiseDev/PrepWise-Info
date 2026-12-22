@@ -11,6 +11,7 @@ import { post as mealimeAlternative } from "./mealime-alternative";
 import { post as hellofreshAlternative } from "./hellofresh-alternative";
 import { post as pantryStaplesList } from "./pantry-staples-list";
 import { post as tapcookAlternative } from "./tapcook-alternative";
+import { post as howToOrganizeAPantry } from "./how-to-organize-a-pantry";
 
 // The post registry.
 //
@@ -33,4 +34,5 @@ export const POSTS: readonly BlogPostDraft[] = [
   hellofreshAlternative,
   pantryStaplesList,
   tapcookAlternative,
+  howToOrganizeAPantry,
 ];
