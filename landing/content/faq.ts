@@ -72,7 +72,7 @@ export const FAQ_ITEMS: readonly FaqItem[] = [
       'App Store review "First Useful Food App!!!", 5 stars, 2026-06-17: "AI tools actually work and are super helpful"',
     question: "Does the AI actually do anything, or is it a chatbot bolted on?",
     answer:
-      "It writes recipes and full-week plans against the food you already have, and it reads photos of your shelves or a receipt to load your pantry. Ask for a high-protein dinner using the chicken and sweet potatoes you have and you get a recipe you can cook, with macros. The plan lands on your calendar rather than staying in the conversation.",
+      "It writes recipes and full-week plans against the food you already have, and it reads photos of your shelves or a receipt to load your pantry. Ask for a high-protein dinner using the chicken and sweet potatoes you have and you get a recipe you can cook, with macros. Open a recipe and ask it to adjust amounts or add timers, and you see a preview before anything is saved.",
   },
   {
     id: "does-prepwise-work-offline",
@@ -110,7 +110,7 @@ export const FAQ_ITEMS: readonly FaqItem[] = [
     provenance: "prepwise-app/src/types/Pantry.ts: expiration field, alert enum, expirationAlertRule per category",
     question: "Does PrepWise track expiry dates?",
     answer:
-      "Yes. A pantry item can carry an expiration date, and each category has its own alert rule, so the spinach warns you sooner than the tinned tomatoes. Items running low are flagged the same way.",
+      "Yes. A pantry item can carry an expiration date, and each category has its own alert rule, so the spinach warns you sooner than the tinned tomatoes. PrepWise suggests a date after you add an item, and it can read one from a photo of the package.",
   },
   {
     id: "what-happens-when-i-plan",
@@ -128,7 +128,7 @@ export const FAQ_ITEMS: readonly FaqItem[] = [
     provenance: "prepwise-app/src/types/Pantry.ts: user-defined categories with preferred unit and alert rule",
     question: "Can I organise the pantry the way my kitchen is actually laid out?",
     answer:
-      "Yes. Items live in categories you name yourself, each with its own preferred unit and expiry alert rule. There is no fixed list of shelves you have to squeeze your kitchen into.",
+      "Yes. Items live in categories you name yourself, each with its own preferred unit and expiry alert rule. The assistant can also suggest category moves: nothing is applied until you tick it, and you can undo.",
   },
 
   // ---- planning ------------------------------------------------------------

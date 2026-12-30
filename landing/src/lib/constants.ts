@@ -153,7 +153,7 @@ export const FEATURES = [
     icon: "CalendarDays" as const,
     title: "AI That Actually Helps",
     description:
-      'Ask PrepWise to "make a high-protein dinner with the chicken and sweet potatoes in my pantry" and it delivers. Custom recipes, full-week plans, and pantry suggestions, all voice-powered.',
+      'Ask PrepWise to "make a high-protein dinner with the chicken and sweet potatoes in my pantry" and it delivers. Or open any recipe and ask for a change, with a preview before anything is saved.',
   },
   {
     icon: "ShoppingCart" as const,
@@ -180,7 +180,7 @@ export const STEPS = [
     number: 3,
     title: "Shop & Cook",
     description:
-      "Your shopping list writes itself: only what you actually need, based on your meal plan and what's already in your pantry.",
+      "Your shopping list writes itself: only what you actually need. Then Cooking Mode takes you through the meal one step at a time.",
   },
 ] as const;
 
