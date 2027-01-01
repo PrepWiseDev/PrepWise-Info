@@ -1,3 +1,5 @@
+import { LATEST_RELEASE_DATE } from "@/lib/releases";
+
 // Canonical origin for the marketing site. ONE source of truth: metadataBase,
 // every per-page canonical, robots.ts, sitemap.ts and the JSON-LD all read it.
 //
@@ -25,6 +27,8 @@ export const SITE_ROUTES = [
   { path: "/", lastModified: "2026-07-26", changeFrequency: "weekly", priority: 1.0 },
   { path: "/faq", lastModified: "2026-07-26", changeFrequency: "monthly", priority: 0.8 },
   { path: "/blog", lastModified: "2026-08-11", changeFrequency: "weekly", priority: 0.7 },
+  // Dated by its newest release, so adding a release needs no edit here.
+  { path: "/whats-new", lastModified: LATEST_RELEASE_DATE, changeFrequency: "monthly", priority: 0.6 },
   { path: "/privacy", lastModified: "2026-09-08", changeFrequency: "yearly", priority: 0.5 },
   { path: "/terms", lastModified: "2026-03-09", changeFrequency: "yearly", priority: 0.5 },
 ] as const;
@@ -83,6 +87,7 @@ export const FOOTER_LINKS = [
     links: [
       { label: "Blog", href: "/blog" },
       { label: "FAQ", href: "/faq" },
+      { label: "What's New", href: "/whats-new" },
     ],
   },
   {
