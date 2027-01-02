@@ -15,6 +15,8 @@ VECTOR (Marketing agent) has read/write access to this repository for content ed
 ### Editable by VECTOR
 - `landing/src/components/*.tsx` — marketing copy, headlines, CTAs, features
 - `landing/src/app/page.tsx` — page structure
+- `landing/content/releases.ts` — patch notes for `/whats-new`, one entry per
+  release (rules at the top of the file; no page code changes)
 - `landing/content/faq.ts` — FAQ questions and answers (keep `source` +
   `provenance` on every question; answers stay PLAIN TEXT, see "SEO content")
 - `landing/content/blog/*.ts` — blog posts, one file per post, plus the one-line
@@ -93,6 +95,8 @@ Landing app (Next.js static export via wrangler.toml → landing/out/):
 - `/` → Home (landing page)
 - `/faq` → FAQ (the site's ONE `FAQPage` schema — see "The FAQ and the blog")
 - `/blog` → Blog index
+- `/whats-new` → Patch notes for every release, from `landing/content/releases.ts`.
+  One page with an anchor per version (`#v1-7-0`), no page per release
 - `/blog/<slug>` → Blog post, generated from `landing/content/blog/`
 - `/<use-case>` → Use-case landing page, generated from `landing/content/pages/`
   (`/meal-prep-app`, `/pantry-tracker`, `/macro-meal-planner`,

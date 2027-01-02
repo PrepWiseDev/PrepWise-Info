@@ -80,6 +80,7 @@ That list is enforced page-by-page in
 | 17 | `pantry staples list` | Blog post | `/blog/pantry-staples-list` | Google autocomplete 2026-11-01 (returns `pantry staples list`, `pantry staples list printable`, `pantry staples on a budget`) + topic-queue #2, cluster 10 | 2026-11-01 |
 | 18 | `tapcook alternative` | Blog post | `/blog/tapcook-alternative` | Google autocomplete 2026-11-15 (returns `tapcook alternative`, `tapcook alternative for android`; `apps like tapcook`) + topic-queue #3 (Apple Ads search term "tapcook: budget meal plans") | 2026-11-15 |
 | 20 | `how to organize a pantry` | Blog post | `/blog/how-to-organize-a-pantry` | Google autocomplete 2026-07-26 (cluster 14 seed) + topic-queue #5; not re-checked 2026-12-15 | 2026-12-15 |
+| 21 | `prepwise patch notes` | Patch notes | `/whats-new` | (inferred) brand query; chosen so it competes with no blog or use-case primary | 2027-01-01 |
 
 **"SERP review" is not the same as keyword research.** It means the phrase was
 searched, the ranking pages were read, and the page was written to match their
