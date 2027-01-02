@@ -21,6 +21,17 @@ export default function PreviewVideo() {
   const [playing, setPlaying] = useState(false);
   const [near, setNear] = useState(false);
 
+  // Apple's engine (every iPad and iPhone browser, and Safari) gets the H.264
+  // file, never the WebM listed first: an iPad drew the playing picture tiny
+  // inside a full-size element. Set on the element, not by reordering the
+  // sources, which the release page check reads in order. Must stay above the
+  // play effect.
+  useEffect(() => {
+    const v = videoRef.current;
+    const mp4 = v?.querySelector('source[type="video/mp4"]')?.getAttribute("src");
+    if (v && mp4 && navigator.vendor.startsWith("Apple")) v.src = mp4;
+  }, []);
+
   useEffect(() => {
     const el = sectionRef.current;
     if (!el) return;
