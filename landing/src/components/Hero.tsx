@@ -77,7 +77,9 @@ export default function Hero() {
               <div className="rounded-[2.1rem] overflow-hidden bg-pw-bg-card">
                 <img
                   src="/screenshots/hero-1.webp"
-                  alt="PrepWise Recipes screen with a featured grilled chicken and tomato basil pasta recipe and liked recipes"
+                  alt="PrepWise Recipes screen with featured and liked recipes"
+                  width={540}
+                  height={1173}
                   className="block w-full h-auto"
                 />
               </div>
@@ -94,7 +96,9 @@ export default function Hero() {
               <div className="rounded-[2.1rem] overflow-hidden bg-pw-bg-card">
                 <img
                   src="/screenshots/hero-2.webp"
-                  alt="PrepWise cooking mode showing step 1 of 6 for balsamic grilled chicken"
+                  alt="PrepWise cooking mode showing one step of a recipe at a time"
+                  width={540}
+                  height={1173}
                   className="block w-full h-auto"
                 />
               </div>
