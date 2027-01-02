@@ -2,6 +2,7 @@ import JsonLd from "@/components/JsonLd";
 import { siteGraph } from "@/lib/schema";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import PreviewVideo from "@/components/PreviewVideo";
 import Features from "@/components/Features";
 import Showcase from "@/components/Showcase";
 import HowItWorks from "@/components/HowItWorks";
@@ -22,6 +23,7 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
+        <PreviewVideo />
         <Features />
         <Showcase />
         <HowItWorks />
